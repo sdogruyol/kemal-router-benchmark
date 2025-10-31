@@ -1,0 +1,18 @@
+name: kemal-route-benchmark
+version: 0.1.0
+
+authors:
+  - Serdar Dogruyol <990485+sdogruyol@users.noreply.github.com>
+
+dependencies:
+  kemal:
+    github: kemalcr/kemal
+    branch: lru-cache
+
+targets:
+  kemal-route-benchmark:
+    main: src/kemal-route-benchmark.cr
+
+crystal: '>= 1.18.2'
+
+license: MIT
